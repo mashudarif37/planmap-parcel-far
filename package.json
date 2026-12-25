@@ -1,0 +1,20 @@
+{
+  "name": "planmap-parcel-far",
+  "version": "1.0.0",
+  "description": "Add floor-area ratio to parcels.",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "planmap-parcel-far": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
