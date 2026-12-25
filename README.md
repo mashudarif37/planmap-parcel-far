@@ -2,6 +2,14 @@
 
 Add floor-area ratio to parcels. Requires Node.js 18+.
 
+## How it works
+
+```text
+Total floor area  ÷  site area  →  far on each parcel
+```
+
+![A parcel with 750 m² of floor area on a 500 m² site has a floor-area ratio of 1.5.](docs/example.png)
+
 ## Install from GitHub
 
 ```sh
